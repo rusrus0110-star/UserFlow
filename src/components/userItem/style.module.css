@@ -1,0 +1,24 @@
+.userItem {
+  padding: 20px 24px;
+  margin: 12px 0;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.userItem:hover {
+  background-color: #f8f9fa;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+  border-color: #4caf50;
+}
+
+.userName {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
